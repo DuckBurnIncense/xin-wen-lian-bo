@@ -388,6 +388,7 @@
       <a href="./news/20261120.md">20 日</a>&nbsp;&nbsp;
       <a href="./news/20261121.md">21 日</a>&nbsp;&nbsp;
       <a href="./news/20261122.md">22 日</a>&nbsp;&nbsp;
+      <a href="./news/20261123.md">23 日</a>&nbsp;&nbsp;
       <a href="./news/20261124.md">24 日</a>&nbsp;&nbsp;
       <a href="./news/20261125.md">25 日</a>&nbsp;&nbsp;
       <a href="./news/20261126.md">26 日</a>&nbsp;&nbsp;
