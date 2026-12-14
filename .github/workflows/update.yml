@@ -16,7 +16,7 @@ jobs:
         with:
           node-version: 24
       - run: npm install
-      - run: npm run index
+      - run: npm run update
       - run: git config --local user.email "github-actions[bot]@github.com"
       - run: git config --local user.name "github-actions[bot]"
       - run: git add .
