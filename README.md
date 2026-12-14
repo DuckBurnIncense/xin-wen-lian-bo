@@ -970,6 +970,7 @@
       <a href="./news/20240416.md">16 日</a>&nbsp;&nbsp;
       <a href="./news/20240417.md">17 日</a>&nbsp;&nbsp;
       <a href="./news/20240418.md">18 日</a>&nbsp;&nbsp;
+      <a href="./news/20240419.md">19 日</a>&nbsp;&nbsp;
       <a href="./news/20240420.md">20 日</a>&nbsp;&nbsp;
       <a href="./news/20240421.md">21 日</a>&nbsp;&nbsp;
       <a href="./news/20240422.md">22 日</a>&nbsp;&nbsp;
