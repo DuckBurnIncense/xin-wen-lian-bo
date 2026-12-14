@@ -6,12 +6,21 @@ import pLimit from 'p-limit';
 import { getNewsTitleAndMainContent, getNewsAbstract, getNewsLinks } from "./xwlb";
 import { buildTable } from "./build-readme-table";
 import { buildNewsMarkdown } from "./build-news-md";
-import { getDate } from "./utils";
+import { getDate, isNumber, parseDate } from "./utils";
 
 import type { CatalogueJson, DailyNews } from "./types";
 
+// 从命令行获取日期
+if (process.argv.length > 3) throw "不支持的命令行参数";
+let inputedDate: number | false = false;
+if (process.argv.length == 3) {
+  inputedDate = Number(process.argv[2]);
+  if (!isNumber(inputedDate)) throw "输入的日期不是数字";
+  if (!parseDate(inputedDate)) throw "输入的日期不合法";
+}
+
 /** 待获取新闻的日期 */
-const DATE = getDate();
+const DATE = inputedDate || getDate();
 
 /** /news 目录 */
 const NEWS_PATH = path.join(import.meta.dirname, 'news');
