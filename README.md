@@ -1072,6 +1072,7 @@
       <a href="./news/20240718.md">18 日</a>&nbsp;&nbsp;
       <a href="./news/20240719.md">19 日</a>&nbsp;&nbsp;
       <a href="./news/20240720.md">20 日</a>&nbsp;&nbsp;
+      <a href="./news/20240721.md">21 日</a>&nbsp;&nbsp;
       <a href="./news/20240722.md">22 日</a>&nbsp;&nbsp;
       <a href="./news/20240723.md">23 日</a>&nbsp;&nbsp;
       <a href="./news/20240724.md">24 日</a>&nbsp;&nbsp;
