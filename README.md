@@ -1721,6 +1721,7 @@
       <a href="./news/20221013.md">13 日</a>&nbsp;&nbsp;
       <a href="./news/20221014.md">14 日</a>&nbsp;&nbsp;
       <a href="./news/20221015.md">15 日</a>&nbsp;&nbsp;
+      <a href="./news/20221016.md">16 日</a>&nbsp;&nbsp;
       <a href="./news/20221017.md">17 日</a>&nbsp;&nbsp;
       <a href="./news/20221018.md">18 日</a>&nbsp;&nbsp;
       <a href="./news/20221019.md">19 日</a>&nbsp;&nbsp;
