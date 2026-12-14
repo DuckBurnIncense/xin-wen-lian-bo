@@ -31,10 +31,18 @@ jobs:
           else
             npm run update
           fi
-      - run: git config --local user.email "github-actions[bot]@github.com"
-      - run: git config --local user.name "github-actions[bot]"
-      - run: git add .
-      - run: git commit -m "AUTO UPDATE [bot]"
+      - name: Commit changes
+        env:
+          DATE: ${{ github.event.inputs.date }}
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add .
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+          else
+            git commit -m "AUTO UPDATE $DATE [bot]"
+          fi
       - name: Push master changes
         uses: ad-m/github-push-action@master
         with:
