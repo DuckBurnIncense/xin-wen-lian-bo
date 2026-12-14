@@ -1626,6 +1626,7 @@
       <a href="./news/20231103.md">3 日</a>&nbsp;&nbsp;
       <a href="./news/20231104.md">4 日</a>&nbsp;&nbsp;
       <a href="./news/20231105.md">5 日</a>&nbsp;&nbsp;
+      <a href="./news/20231106.md">6 日</a>&nbsp;&nbsp;
       <a href="./news/20231107.md">7 日</a>&nbsp;&nbsp;
       <a href="./news/20231108.md">8 日</a>&nbsp;&nbsp;
       <a href="./news/20231109.md">9 日</a>&nbsp;&nbsp;
