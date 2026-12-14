@@ -389,7 +389,6 @@
       <a href="./news/20261121.md">21 日</a>&nbsp;&nbsp;
       <a href="./news/20261122.md">22 日</a>&nbsp;&nbsp;
       <a href="./news/20261124.md">24 日</a>&nbsp;&nbsp;
-      <a href="./news/20261124.md">24 日</a>&nbsp;&nbsp;
       <a href="./news/20261125.md">25 日</a>&nbsp;&nbsp;
       <a href="./news/20261126.md">26 日</a>&nbsp;&nbsp;
       <a href="./news/20261127.md">27 日</a>&nbsp;&nbsp;
@@ -405,6 +404,7 @@
       <a href="./news/20261205.md">5 日</a>&nbsp;&nbsp;
       <a href="./news/20261206.md">6 日</a>&nbsp;&nbsp;
       <a href="./news/20261208.md">8 日</a>&nbsp;&nbsp;
+      <a href="./news/20261214.md">14 日</a>&nbsp;&nbsp;
     </td>
   </tr>
   <tr>
