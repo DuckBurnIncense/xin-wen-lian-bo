@@ -1464,6 +1464,7 @@
       <a href="./news/20230612.md">12 日</a>&nbsp;&nbsp;
       <a href="./news/20230613.md">13 日</a>&nbsp;&nbsp;
       <a href="./news/20230614.md">14 日</a>&nbsp;&nbsp;
+      <a href="./news/20230615.md">15 日</a>&nbsp;&nbsp;
       <a href="./news/20230616.md">16 日</a>&nbsp;&nbsp;
       <a href="./news/20230617.md">17 日</a>&nbsp;&nbsp;
       <a href="./news/20230618.md">18 日</a>&nbsp;&nbsp;
