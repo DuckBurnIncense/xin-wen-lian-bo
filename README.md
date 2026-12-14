@@ -404,6 +404,7 @@
     <td><strong>12 月</strong></td>
     <td>
       <a href="./news/20261201.md">1 日</a>&nbsp;&nbsp;
+      <a href="./news/20261202.md">2 日</a>&nbsp;&nbsp;
       <a href="./news/20261203.md">3 日</a>&nbsp;&nbsp;
       <a href="./news/20261204.md">4 日</a>&nbsp;&nbsp;
       <a href="./news/20261205.md">5 日</a>&nbsp;&nbsp;
