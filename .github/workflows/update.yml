@@ -2,6 +2,12 @@ name: Update today xin wen lian bo
 
 on:
   workflow_dispatch:
+    inputs:
+      date:
+        description: '请输入需要更新的日期（例如：20260101）'
+        required: false
+        type: string
+        default: ''
   schedule:
     # 东八区 (UTC+8), 所以要-8小时
     - cron: '30 12 * * *'
@@ -16,7 +22,15 @@ jobs:
         with:
           node-version: 24
       - run: npm install
-      - run: npm run update
+      - name: Run update
+        env:
+          DATE: ${{ github.event.inputs.date }}
+        run: |
+          if [ -n "$DATE" ]; then
+            npm run update -- "$DATE"
+          else
+            npm run update
+          fi
       - run: git config --local user.email "github-actions[bot]@github.com"
       - run: git config --local user.name "github-actions[bot]"
       - run: git add .
