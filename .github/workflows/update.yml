@@ -42,7 +42,11 @@ jobs:
           if git diff --cached --quiet; then
             echo "No changes to commit"
           else
-            git commit -m "AUTO UPDATE $DATE [bot]"
+            if [ -n "$DATE" ]; then
+              git commit -m "UPDATE $DATE [bot]"
+            else
+              git commit -m "AUTO UPDATE [bot]"
+            fi
           fi
       - name: Push master changes
         uses: ad-m/github-push-action@master
