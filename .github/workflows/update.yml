@@ -9,8 +9,8 @@ on:
         type: string
         default: ''
   schedule:
-    # 东八区 (UTC+8), 所以要-8小时
-    - cron: '30 12 * * *'
+    - cron: '30 20 * * *'
+      timezone: 'Asia/Shanghai'
 
 jobs:
   update:
@@ -25,6 +25,7 @@ jobs:
       - name: Run update
         env:
           DATE: ${{ github.event.inputs.date }}
+          TZ: Asia/Shanghai
         run: |
           if [ -n "$DATE" ]; then
             npm run update -- "$DATE"
