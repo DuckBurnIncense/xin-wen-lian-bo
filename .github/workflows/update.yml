@@ -8,9 +8,11 @@ on:
         required: false
         type: string
         default: ''
-  schedule:
-    - cron: '30 20 * * *'
-      timezone: 'Asia/Shanghai'
+  # 近期 GitHub Action cron 有超长不规律延迟，临时禁用 schedule，由外部 API 触发。
+  # 参见 issue #6
+  # schedule:
+  #   - cron: '30 20 * * *'
+  #     timezone: 'Asia/Shanghai'
 
 jobs:
   update:
