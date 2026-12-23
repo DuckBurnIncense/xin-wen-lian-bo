@@ -422,6 +422,7 @@
       <a href="./news/20261217.md">17 日</a>&nbsp;&nbsp;
       <a href="./news/20261218.md">18 日</a>&nbsp;&nbsp;
       <a href="./news/20261219.md">19 日</a>&nbsp;&nbsp;
+      <a href="./news/20261220.md">20 日</a>&nbsp;&nbsp;
     </td>
   </tr>
   <tr>
