@@ -420,6 +420,7 @@
       <a href="./news/20261215.md">15 日</a>&nbsp;&nbsp;
       <a href="./news/20261216.md">16 日</a>&nbsp;&nbsp;
       <a href="./news/20261217.md">17 日</a>&nbsp;&nbsp;
+      <a href="./news/20261218.md">18 日</a>&nbsp;&nbsp;
     </td>
   </tr>
   <tr>
