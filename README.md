@@ -433,6 +433,7 @@
       <a href="./news/20261228.md">28 日</a>&nbsp;&nbsp;
       <a href="./news/20261229.md">29 日</a>&nbsp;&nbsp;
       <a href="./news/20261230.md">30 日</a>&nbsp;&nbsp;
+      <a href="./news/20261231.md">31 日</a>&nbsp;&nbsp;
     </td>
   </tr>
   <tr>
