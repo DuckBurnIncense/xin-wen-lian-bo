@@ -9,6 +9,15 @@
 <!-- MENU BELOW -->
 <table>
   <tr>
+    <td colspan="2"><center><strong>2027 年</strong></center></td>
+  </tr>
+  <tr>
+    <td><strong>1 月</strong></td>
+    <td>
+      <a href="./news/20270101.md">1 日</a>&nbsp;&nbsp;
+    </td>
+  </tr>
+  <tr>
     <td colspan="2"><center><strong>2026 年</strong></center></td>
   </tr>
   <tr>
