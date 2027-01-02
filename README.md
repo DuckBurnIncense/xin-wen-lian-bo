@@ -15,6 +15,7 @@
     <td><strong>1 月</strong></td>
     <td>
       <a href="./news/20270101.md">1 日</a>&nbsp;&nbsp;
+      <a href="./news/20270102.md">2 日</a>&nbsp;&nbsp;
     </td>
   </tr>
   <tr>
